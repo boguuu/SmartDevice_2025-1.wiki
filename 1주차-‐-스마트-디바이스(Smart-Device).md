@@ -25,7 +25,7 @@ ex) 스마트폰, 태블릿 피시와 같은 최첨단 기능의 휴대용 기�
 
 </aside>
 
-![image.png](attachment:76d57233-5bbe-41db-a572-6d961df6135c:image.png)
+![image](https://github.com/user-attachments/assets/24307c60-d3e3-415f-b280-a8d70960e104)
 
 ## 범위
 
@@ -35,7 +35,7 @@ ex) 스마트폰, 태블릿 피시와 같은 최첨단 기능의 휴대용 기�
 > 
 - 웨어러블기기, 스마트 가전, 디지털 시이니지, 증강현실기기 등 다양한 형태의 제품을 포함
 
-![image.png](attachment:4f787f5e-850f-430d-ab92-c1a63d353ac5:image.png)
+![image](https://github.com/user-attachments/assets/71b9a0a4-aa38-4ef3-aecf-3b0552a7c7e6)
 
 ## **스마트디바이스의 주요 역할**
 
