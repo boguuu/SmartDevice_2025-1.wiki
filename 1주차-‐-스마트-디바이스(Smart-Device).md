@@ -137,6 +137,13 @@ CPU는 컴퓨터의 핵심 연산 장치로 강력한 성능을 제공하지만,
 
 </aside>
 
+<aside>
+
+🔷
+**현 프로젝트는 ESP32 (IoT 디바이스)사용!**
+
+</aside>
+
 ### **4. SoC (System on Chip)**
 
 - **정의:**하나의 칩에 CPU, RAM, GPU, 통신 모듈(Wi-Fi, Bluetooth), I/O 컨트롤러 등을 통합한 시스템.
