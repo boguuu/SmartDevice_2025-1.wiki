@@ -24,7 +24,7 @@
 
 ---
 
-## **[Arduino IDE](https://www.arduino.cc/en/software) 설치**
+## **Arduino IDE 설치**
 
 ---
 
@@ -54,7 +54,7 @@
 
 ---
 
-1. SILICON LABS공식 사이트 접속 및 다운로드→ [[CP210X 드라이버](https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers)](https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers)
+1. SILICON LABS공식 사이트 접속 및 다운로드→ [CP210X 드라이버](https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers)
 
 ![4](https://github.com/user-attachments/assets/f1fab70c-61a4-4c33-a285-3ee6305ae31c)
 
