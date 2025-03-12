@@ -142,6 +142,9 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 3. **코드 실행**
 
 
+https://github.com/user-attachments/assets/cca878bb-6a98-4102-9dd1-1a69264e2415
+
+
 []()
 
 ## delay(500);
@@ -161,6 +164,11 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 
 2. **코드 실행**
 
+
+https://github.com/user-attachments/assets/696d65f6-b7bc-464c-9754-24a8c4d7c563
+
+
+
 ## delay(2000);
 
 ---
@@ -177,3 +185,7 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 </aside>
 
 2. **코드 실행**
+
+
+https://github.com/user-attachments/assets/e4b82d79-efbb-41ce-b32f-bb86b485b321
+
