@@ -1,18 +1,18 @@
-## **Arduino IDE 2.0 소개**
+# **Arduino IDE 2.0 소개**
 
 ---
 
-### **✅ IDE란?**
+## **✅ IDE란?**
 
 - IDE(Integrated Development Environment)는 소프트웨어 개발을 위한 도구들을 하나의 인터페이스에서 제공하는 소프트웨어
 - 코드 편집기, 컴파일러, 디버거, 빌드 자동화 도구, 버전 관리 도구 등이 포함
 
-### **✅ Arduino IDE란?**
+## **✅ Arduino IDE란?**
 
 - **Arduino 보드를 프로그래밍하기 위한 통합 개발 환경(IDE)**
 - C++ 기반의 스케치(Sketch) 프로그래밍 지원
 
-### **✅ Arduino IDE 2.0의 특징**
+## **✅ Arduino IDE 2.0의 특징**
 
 - 성능 향상 (더 빠른 컴파일 속도)
 - UI 개선 (더 직관적인 인터페이스)
