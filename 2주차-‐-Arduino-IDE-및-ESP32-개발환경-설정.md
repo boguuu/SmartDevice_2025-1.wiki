@@ -96,6 +96,7 @@
 
     <aside>
     ❓
+    
     Arduino IDE에서는 기본적으로 ESP32 보드를 지원하지 않기 때문에, 추가적인 보드 매니저 URL을 등록해야 함.
     package_esp32_index.json 파일에는 ESP32용 보드 패키지 정보, 라이브러리, 툴체인 등이 포함되어 있음.
     </aside>
