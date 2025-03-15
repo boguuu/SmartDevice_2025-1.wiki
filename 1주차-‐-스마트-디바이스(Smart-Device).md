@@ -192,7 +192,7 @@ AP는 스마트폰의 핵심 프로세서로, CPU + GPU + 멀티미디어 기능
 ---
 
 > ESP32는 Espressif Systems에서 개발한 SoC(System on Chip)로, 다양한 개발 보드에서 활용
-대표적인 ESP32 적용 보드에는 **ESP32 DEVKIT V1, NodeMCU-32S, ESP32-WROOM-32, ESP32-CAM** 등
+대표적인 ESP32 적용 보드에는 **ESP32 DEVKIT V1, NodeMCU-32S, ESP32-WROOM-32, ESP32-CAM** 등이 있음
 > 
 
 ### **1. ESP32 DEVKIT V1**
