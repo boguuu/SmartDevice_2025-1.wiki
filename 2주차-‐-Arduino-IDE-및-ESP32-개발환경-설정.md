@@ -6,6 +6,7 @@
 
 - IDE(Integrated Development Environment)는 소프트웨어 개발을 위한 도구들을 하나의 인터페이스에서 제공하는 소프트웨어
 - 코드 편집기, 컴파일러, 디버거, 빌드 자동화 도구, 버전 관리 도구 등이 포함
+- 대표적으로 VS Code, PyCharm, IntelliJ, Eclipse, Xcode 등이 있음
 
 ## **✅ Arduino IDE란?**
 
