@@ -22,7 +22,7 @@
 
 # 개발환경 세팅하기
 
----
+
 
 ## **Arduino IDE 설치**
 
@@ -34,9 +34,6 @@
     > 
     ![1](https://github.com/user-attachments/assets/b5777f0b-796a-4134-a053-30bfb5d12ce9)
 
-## **Arduino IDE 설치**
-
----
 2. 현재 자신의 컴퓨터에 맞게 다운로드
 
     > window를 사용하고 있으므로 window 버전 다운로드
