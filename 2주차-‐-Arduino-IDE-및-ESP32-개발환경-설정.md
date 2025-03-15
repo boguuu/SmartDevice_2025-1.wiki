@@ -20,6 +20,40 @@
 - 내장 디버거 지원
 - Arduino Cloud와의 동기화 가능
 
+# 🖥️ **IDE의 주요 기능**
+
+---
+
+## **✅코드 편집 기능**
+
+- 구문 강조(Syntax Highlighting)
+- 자동 완성(Code Auto-completion)
+- 코드 폴딩(Code Folding)
+
+---
+
+## **✅ 디버깅 기능**
+
+- 중단점(Breakpoint) 설정
+- 스택 추적(Stack Trace)
+- 변수 검사 및 수정
+
+---
+
+## **✅ 빌드 및 실행**
+
+- 프로젝트 빌드(Build System)
+- 실행(Run & Debug)
+- 자동화 스크립트 사용 (Makefile, Gradle, Maven 등)
+
+---
+
+## **✅ 버전 관리 통합**
+
+- Git, SVN 등의 버전 관리 시스템과 연동
+- 변경 사항 추적 및 병합 지원
+- 원격 저장소(GitHub, GitLab)와 연결
+
 # 개발환경 세팅하기
 
 
