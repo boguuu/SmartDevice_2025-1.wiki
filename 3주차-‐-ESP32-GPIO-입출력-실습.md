@@ -228,7 +228,7 @@ void setup() {
 }
 
 void loop() {
-  if (digitalRead(BUTTON_PIN) == HIGH) { // 풀업 저항 사용
+  if (digitalRead(BUTTON_PIN) == HIGH) { // 풀업 저항 사용❗
     digitalWrite(LED_PIN, HIGH); // LED 끄기
   } else {
     digitalWrite(LED_PIN, LOW); // LED 켜기
@@ -269,7 +269,7 @@ void setup() {
 }
 
 void loop() {
-  if (digitalRead(BUTTON_PIN) == LOW) { // 풀다운 저항을 사용
+  if (digitalRead(BUTTON_PIN) == LOW) { // 풀다운 저항을 사용❗
     digitalWrite(LED_PIN, HIGH); // LED 켜기
   } else {
     digitalWrite(LED_PIN, LOW); // LED 끄기
@@ -284,21 +284,22 @@ void loop() {
 https://github.com/user-attachments/assets/9654249e-bc47-42b5-a6aa-51c008282101
 
 
-## **풀업 저항과 풀다운 저항**
+# **풀업 저항과 풀다운 저항**
 
 ---
 
-- **풀업 저항 (Pull-up Resistor):** 높은 전압(VCC)에 연결된 저항
-- **풀다운 저항 (Pull-down Resistor):** 낮은 전압(GND)에 연결된 저항
+❗**풀업 저항 (Pull-up Resistor):** 높은 전압(VCC)에 연결된 저항
+
+❗**풀다운 저항 (Pull-down Resistor):** 낮은 전압(GND)에 연결된 저항
 
 <aside>
-✔️
+💡
 
 이 두 개념은 디지털 회로에서 **입력 신호가 불안정해지는 현상(플로팅 현상, Floating Issue)을 방지**하기 위해 사용
 
 </aside>
 
-### **플로팅(Floating) 현상이란?**
+## **플로팅(Floating) 현상이란?**
 
 ---
 
@@ -306,7 +307,7 @@ https://github.com/user-attachments/assets/9654249e-bc47-42b5-a6aa-51c008282101
 - 전압이 불안정하여 0V, 5V 또는 그 중간값이 될 수 있어 **예측 불가능한 상태**가 발생
 - 플로팅 상태에서는 **노이즈에 취약**하며, 회로의 동작이 불안정해질 가능성이 높음
 
-### **플로팅 현상을 해결하는 방법**
+## **플로팅 현상을 해결하는 방법**
 
 ---
 
