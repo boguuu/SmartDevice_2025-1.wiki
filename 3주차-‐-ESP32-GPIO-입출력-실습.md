@@ -287,6 +287,8 @@ https://github.com/user-attachments/assets/9654249e-bc47-42b5-a6aa-51c008282101
 # **풀업 저항과 풀다운 저항**
 
 ---
+> ESP32의 GPIO 핀은 기본적으로 내부 풀업( Pull-up ) 및 풀다운( Pull-down ) 저항을 지원
+>
 
 ❗**풀업 저항 (Pull-up Resistor):** 높은 전압(VCC)에 연결된 저항
 
