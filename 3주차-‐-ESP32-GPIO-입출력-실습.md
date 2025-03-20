@@ -1,20 +1,25 @@
-# **ESP32의 GPIO란?**
+# 🖥️**ESP32의 GPIO**
+
 ---
-- **GPIO (General Purpose Input Output)**
-    - 다목적 입출력 핀으로, 디지털 신호를 입력받거나 출력할 수 있음
-    - ESP32는 **최대 34개의 GPIO 핀**을 제공
-- **GPIO 핀의 역할**
-    - 디지털 입력/출력 (HIGH, LOW)
-    - 아날로그 입력 (ADC)
-        - **ADC(Analog-to-Digital Converter)?**
-        
-        ADC(아날로그-디지털 변환기)는 아날로그 신호(전압)를 디지털 값으로 변환하는 장치입니다. ESP32는 최대 18개의 ADC 입력 채널을 제공하며, 센서 데이터 측정, 신호 처리, 전압 감지 등에 활용
-        
-    - PWM 출력 (LED 밝기 조절, 모터 속도 조절)
-        - **PWM(Pulse Width Modulation)?**
-        
-        PWM(펄스 폭 변조)은 디지털 신호를 사용하여 아날로그 출력처럼 보이도록 하는 기법
-        ESP32는 최대 16채널의 PWM 출력을 지원하며, 주로 LED 밝기 조절, 모터 속도 제어, 오디오 신호 생성 등에 활용
+
+## **GPIO (General Purpose Input Output)**
+
+- 다목적 입출력 핀으로, 디지털 신호를 입력받거나 출력할 수 있음
+- ESP32는 **최대 34개의 GPIO 핀**을 제공
+
+## **GPIO 핀의 역할**
+
+- 디지털 입력/출력 (HIGH, LOW)
+- 아날로그 입력 (ADC)
+    - **ADC(Analog-to-Digital Converter)?**
+    
+    ADC(아날로그-디지털 변환기)는 아날로그 신호(전압)를 디지털 값으로 변환하는 장치입니다. ESP32는 최대 18개의 ADC 입력 채널을 제공하며, 센서 데이터 측정, 신호 처리, 전압 감지 등에 활용
+    
+- PWM 출력 (LED 밝기 조절, 모터 속도 조절)
+    - **PWM(Pulse Width Modulation)?**
+    
+    PWM(펄스 폭 변조)은 디지털 신호를 사용하여 아날로그 출력처럼 보이도록 하는 기법
+    ESP32는 최대 16채널의 PWM 출력을 지원하며, 주로 LED 밝기 조절, 모터 속도 제어, 오디오 신호 생성 등에 활용
         
 ![image1](https://github.com/user-attachments/assets/201cbcdc-8c35-43b9-9d67-29d2007335f9)
 
