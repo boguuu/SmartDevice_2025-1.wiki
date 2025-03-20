@@ -1,5 +1,3 @@
-# 제목 없음
-
 # **ESP32 GPIO 입출력 실습**
 
 ---
@@ -122,6 +120,10 @@ void loop() {
 
 ---
 
+https://github.com/user-attachments/assets/5c028756-aa03-48dd-885f-0c4ec7d54a26
+
+
+
 # **아날로그 출력(PWM) – LED 밝기 조절**
 
 ---
@@ -159,17 +161,20 @@ LED 밝기 조절, 모터 속도 제어 등에 사용된다. **ESP32의 PWM 기
 #define LED_PIN 4
 
 void setup() {
-  pinMode(LED_PIN, OUTPUT);
+  pinMode(LED_PIN, OUTPUT);  // LED 핀을 출력 모드로 설정
 }
 
 void loop() {
+  // LED 밝기를 0부터 255까지 점점 증가시키는 루프
   for (int brightness = 0; brightness <= 255; brightness++) {
-    analogWrite(LED_PIN, brightness);
-    delay(10);
+    analogWrite(LED_PIN, brightness);  // 현재 밝기 값으로 LED 출력
+    delay(10);  // 10ms 대기하여 부드럽게 변화하도록 함
   }
+
+  // LED 밝기를 255부터 0까지 점점 감소시키는 루프
   for (int brightness = 255; brightness >= 0; brightness--) {
-    analogWrite(LED_PIN, brightness);
-    delay(10);
+    analogWrite(LED_PIN, brightness);  // 현재 밝기 값으로 LED 출력
+    delay(10);  // 10ms 대기하여 부드럽게 변화하도록 함
   }
 }
 ```
@@ -178,7 +183,11 @@ void loop() {
 
 ---
 
-# **디지털 입력 – 버튼을 이용한 LED 제어**
+https://github.com/user-attachments/assets/8449b664-83a6-42ae-bd8e-eec232aa6bac
+
+
+
+# **디지털 입력 – 버튼을 이용한 LED 제어(버튼을 눌렀을 때 소등)**
 
 ---
 
@@ -218,10 +227,10 @@ void setup() {
 }
 
 void loop() {
-  if (digitalRead(BUTTON_PIN) == HIGH) {
-    digitalWrite(LED_PIN, HIGH);
+  if (digitalRead(BUTTON_PIN) == HIGH) { // 풀업 저항 사용
+    digitalWrite(LED_PIN, HIGH); // LED 끄기
   } else {
-    digitalWrite(LED_PIN, LOW);
+    digitalWrite(LED_PIN, LOW); // LED 켜기
   }
 }
 ```
@@ -230,9 +239,49 @@ void loop() {
 
 ---
 
-# 추가
+https://github.com/user-attachments/assets/a5baf443-acbc-424f-81ea-4cc2686341b3
+
+
+
+# **(응용)디지털 입력 – 버튼을 이용한 LED 제어(버튼을 눌렀을 때 점등)**
 
 ---
+
+<aside>
+✔️
+
+**버튼을 눌렀을 때 LED가 켜지게 하려면 버튼이 LOW일 때 LED를 HIGH로 설정**
+
+</aside>
+
+## 디지털 입력 코드
+
+---
+
+```
+#define LED_PIN 4
+#define BUTTON_PIN 33
+
+void setup() {
+  pinMode(LED_PIN, OUTPUT);
+  pinMode(BUTTON_PIN, INPUT);
+}
+
+void loop() {
+  if (digitalRead(BUTTON_PIN) == LOW) { // 풀다운 저항을 사용
+    digitalWrite(LED_PIN, HIGH); // LED 켜기
+  } else {
+    digitalWrite(LED_PIN, LOW); // LED 끄기
+  }
+}
+```
+
+## 결과
+
+---
+
+https://github.com/user-attachments/assets/9654249e-bc47-42b5-a6aa-51c008282101
+
 
 ## **풀업 저항과 풀다운 저항**
 
