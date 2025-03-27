@@ -122,6 +122,7 @@ https://github.com/user-attachments/assets/64a3e063-b19a-460c-acd7-b8f5a333c169
 > ADC(아날로그-디지털 변환기)는 아날로그 신호(전압)를 디지털 값으로 변환하는 장치
 ESP32는 최대 18개의 ADC 입력 채널을 제공하며, 센서 데이터 측정, 신호 처리, 전압 감지 등에 활용
 > 
+💡연속적인 analog 신호를 0과 1로 discrete하게 구성된 digital 신호로 변환하는 칩(I/C)
 
 ## **ESP32의 ADC 특징**
 
