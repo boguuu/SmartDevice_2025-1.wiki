@@ -32,7 +32,7 @@ ESP32는 최대 16채널의 PWM 출력을 지원하며, 주로 LED 밝기 조절
         
 ![스크린샷 2025-03-27 212944](https://github.com/user-attachments/assets/baec53df-00c6-41e7-be43-4f7d6c23a8cf)
 
-## **ESP32에서 PWM 설정방법**
+## **ESP32에서 PWM 설정**
 
 ---
 
