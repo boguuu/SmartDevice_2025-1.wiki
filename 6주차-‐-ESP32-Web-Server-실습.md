@@ -8,7 +8,7 @@
 
 ESP32는 내장 WiFi 기능을 통해 웹서버 기능을 구현 가능. 
 
-크게 **STA 모드(Station 모드)**와 **AP 모드(Access Point 모드)**로 구분
+**STA 모드(Station 모드)**와 **AP 모드(Access Point 모드)**로 구분
 
 ## WiFi 연결 모드:
 
