@@ -706,8 +706,7 @@ client.publish("user1/esp32/ultra", sensorString);
 
 </aside>
 
-
-https://github.com/user-attachments/assets/c600319f-24ed-4854-913f-18ff32ec1a64
+https://github.com/user-attachments/assets/c0cc4003-77c3-48df-8d8e-5339085b5b3b
 
 
 <aside>
